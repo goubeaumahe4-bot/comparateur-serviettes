@@ -1,0 +1,24 @@
+[
+{
+"id": "always-ultra-10",
+"brand": "Always",
+"name": "Always Ultra - 10 pcs",
+"price": 3.49,
+"currency": "EUR",
+"image": "https://images-na.ssl-images-amazon.com/images/I/81xU7QH2dtL._AC_SL1500_.jpg",
+"promo": "-15% code WELCOME",
+"url": "https://www.amazon.fr/dp/example1",
+"fetchedAt": "2025-12-11T12:00:00Z"
+},
+{
+"id": "ob-night-8",
+"brand": "o.b.",
+"name": "o.b. Night - 8 pcs",
+"price": 2.99,
+"currency": "EUR",
+"image": "https://m.media-amazon.com/images/I/61h8YwI71CL._AC_SL1500_.jpg",
+"promo": "2 pour 1 (promotion limitée)",
+"url": "https://www.amazon.fr/dp/example2",
+"fetchedAt": "2025-12-11T12:00:00Z"
+}
+]
